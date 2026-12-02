@@ -1,14 +1,4 @@
 
-## 👋 &nbsp;Hey there! I'm Denys
-
-### 👨🏻‍💻 &nbsp;About Me
-
-💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🌱 &nbsp;I'm on track for learning more about Frontend development.\
-✉️ &nbsp;You can contact me on my email(sickadenis@gmail.com) or in another social media. I'll try to respond as soon as I can.\
-📄 &nbsp;Please take a look at my [Portfolio](https://portfolio-one-sepia-31.vercel.app/) for more details about me. I'm open to feedback and suggestions!
-
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
 ### 🛠 &nbsp;Tech Stack
 
